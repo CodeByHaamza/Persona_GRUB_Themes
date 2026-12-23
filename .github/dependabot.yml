@@ -1,0 +1,10 @@
+# Les actions sont épinglées par SHA : Dependabot propose les nouvelles versions.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
